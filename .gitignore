@@ -1,0 +1,4 @@
+# Private source files (CVs, profiles, notes)
+*.pdf
+*.docx
+/*.txt
